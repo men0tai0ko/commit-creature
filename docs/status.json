@@ -1,21 +1,13 @@
 {
-  "last_run": "2026-12-14T05:27:55.857436+00:00",
-  "score": 2,
+  "last_run": "2026-12-15T11:52:02.941204+00:00",
+  "score": -1,
   "stage": "成体",
   "stage_index": 2,
   "stage_min_exp": 30,
   "next_stage_exp": 70,
-  "mood": "good",
-  "exp": 65,
+  "mood": "hungry",
+  "exp": 64,
   "history": [
-    {
-      "date": "2026-11-13",
-      "score": 2,
-      "exp": 52,
-      "commits": 1,
-      "merged_prs": 0,
-      "closed_issues": 0
-    },
     {
       "date": "2026-11-14",
       "score": 2,
@@ -245,6 +237,14 @@
       "score": 2,
       "exp": 65,
       "commits": 1,
+      "merged_prs": 0,
+      "closed_issues": 0
+    },
+    {
+      "date": "2026-12-15",
+      "score": -1,
+      "exp": 64,
+      "commits": 0,
       "merged_prs": 0,
       "closed_issues": 0
     }
