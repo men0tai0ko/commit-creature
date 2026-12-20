@@ -6,12 +6,12 @@
     </radialGradient>
   </defs>
   <rect width="300" height="300" rx="20" fill="url(#bg)"/>
-  <circle cx="150" cy="57.39999999999999" r="9" fill="#8be0b0" stroke="#555" stroke-width="2"/><path d="M 81.60000000000001 125.80000000000001 L 41.7 97.3" stroke="#555" stroke-width="3" stroke-linecap="round"/><path d="M 218.39999999999998 125.80000000000001 L 258.3 97.3" stroke="#555" stroke-width="3" stroke-linecap="round"/><polygon points="121.5,51.7 138.6,17.5 155.7,51.7" fill="#fff3b0" stroke="#555" stroke-width="2"/><polygon points="161.4,51.7 178.5,11.799999999999983 195.6,51.7" fill="#fff3b0" stroke="#555" stroke-width="2"/>
-  <circle cx="150" cy="160" r="114" fill="#8be0b0" stroke="#555" stroke-width="3"/>
-  <circle cx="87.3" cy="177.1" r="25.080000000000002" fill="#ff8fa3" opacity="0.6"/>
-  <circle cx="212.7" cy="177.1" r="25.080000000000002" fill="#ff8fa3" opacity="0.6"/>
+  <circle cx="150" cy="57.39999999999999" r="9" fill="#c9c9c9" stroke="#555" stroke-width="2"/><path d="M 81.60000000000001 125.80000000000001 L 41.7 97.3" stroke="#555" stroke-width="3" stroke-linecap="round"/><path d="M 218.39999999999998 125.80000000000001 L 258.3 97.3" stroke="#555" stroke-width="3" stroke-linecap="round"/><polygon points="121.5,51.7 138.6,17.5 155.7,51.7" fill="#fff3b0" stroke="#555" stroke-width="2"/><polygon points="161.4,51.7 178.5,11.799999999999983 195.6,51.7" fill="#fff3b0" stroke="#555" stroke-width="2"/>
+  <circle cx="150" cy="160" r="114" fill="#c9c9c9" stroke="#555" stroke-width="3"/>
+  <circle cx="87.3" cy="177.1" r="25.080000000000002" fill="#e0aaff" opacity="0.6"/>
+  <circle cx="212.7" cy="177.1" r="25.080000000000002" fill="#e0aaff" opacity="0.6"/>
   <circle cx="113.52" cy="148.6" r="7.8" fill="#333"/>
   <circle cx="186.48000000000002" cy="148.6" r="7.8" fill="#333"/>
-  <path d="M 134 194.2 Q 150 222.7 166 194.2" stroke="#555" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <text x="150" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#555">進化体 ・ EXP 74</text>
+  <path d="M 136 199.9 Q 150 188.5 164 199.9" stroke="#555" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="150" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#555">進化体 ・ EXP 73</text>
 </svg>
